@@ -1,0 +1,2 @@
+# biblioteki systemowe:
+ffmpeg (ffmpeg   8.0.0   gpl_hf226373_105   conda-forge)

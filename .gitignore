@@ -1,6 +1,5 @@
 .env
 environment.yml
-requirements.txt
 *.ipynb
 *__app*.py
 .vscode
